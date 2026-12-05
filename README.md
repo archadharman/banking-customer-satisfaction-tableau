@@ -52,6 +52,10 @@ The Tableau dashboard includes:
 5. Satisfaction Category Breakdown
 6. Complaint Volume vs. Satisfaction by Type
 
+## 📊 Dashboard Preview
+
+![Banking Customer Satisfaction Dashboard](./banking_customer_satisfaction_dashboard.png)
+
 ### Dashboard Filters
 
 - Month Name
