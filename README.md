@@ -54,7 +54,7 @@ The Tableau dashboard includes:
 
 ## 📊 Dashboard Preview
 
-![Banking Customer Satisfaction Dashboard](./banking_customer_satisfaction_dashboard.png)
+![Banking Customer Satisfaction Dashboard](./Dashboard.png)
 
 ### Dashboard Filters
 
