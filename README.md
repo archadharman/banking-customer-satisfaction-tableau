@@ -77,7 +77,7 @@ This analysis helps identify complaint patterns, monitor service performance, ev
 | File Name | Description |
 |---|---|
 | [Cleaned Dataset](./banking_customer_satisfaction%207_Powerquery%20cleaned.xlsx) | Download the cleaned Excel dataset |
-| [Tableau Dashboard](./Banking_Customer_Satisfaction.twbx) | Open or download the Tableau workbook |
+| [Tableau Dashboard](./Banking_Complaint_Dashboard.twbx) | Open or download the Tableau workbook |
 
 
 ## Author
