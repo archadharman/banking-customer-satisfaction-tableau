@@ -72,10 +72,13 @@ The Tableau dashboard includes:
 
 This analysis helps identify complaint patterns, monitor service performance, evaluate customer satisfaction, and highlight opportunities to improve complaint resolution processes.
 
-## Project Files
+## 📂 Project Files
 
-- `banking_customer_satisfaction 7_Powerquery cleaned.xlsx` – Cleaned dataset.
-- Tableau workbook – Interactive dashboard.
+| File Name | Description |
+|---|---|
+| [Cleaned Dataset](./banking_customer_satisfaction%207_Powerquery%20cleaned.xlsx) | Download the cleaned Excel dataset |
+| [Tableau Dashboard](./Banking_Customer_Satisfaction.twbx) | Open or download the Tableau workbook |
+
 
 ## Author
 
